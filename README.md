@@ -13,7 +13,13 @@ I design, build and operate **enterprise software and AI systems**. I lead NovAI
 
 ## Interactive demos
 
-Both run in your browser with synthetic data.
+These four examples run in your browser with synthetic data.
+
+| [Quote Revision Lab](https://luissalve.github.io/quote-revision-lab/) | [Voice Handoff Lab](https://luissalve.github.io/voice-handoff-lab/) |
+| --- | --- |
+| [![Quote Revision Lab interactive demo](https://raw.githubusercontent.com/luissalve/quote-revision-lab/main/assets/preview.png)](https://luissalve.github.io/quote-revision-lab/) | [![Voice Handoff Lab interactive demo](https://raw.githubusercontent.com/luissalve/voice-handoff-lab/main/assets/preview.png)](https://luissalve.github.io/voice-handoff-lab/) |
+| A wider plate and two more holes change a 50-piece quote. Check the cost of each change before approving it. | Did the caller say Thursday or Friday? Replay the correction and review the handoff in two sample calls. |
+| [Compare drawings](https://luissalve.github.io/quote-revision-lab/) · [JavaScript source](https://github.com/luissalve/quote-revision-lab) | [Listen to a call](https://luissalve.github.io/voice-handoff-lab/) · [JavaScript source](https://github.com/luissalve/voice-handoff-lab) |
 
 | [Cargo Receiving Lab](https://luissalve.github.io/cargo-receiving-lab/) | [Invoice Match Lab](https://luissalve.github.io/invoice-match-lab/) |
 | --- | --- |
