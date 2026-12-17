@@ -11,8 +11,6 @@
 
 I design, build and operate **enterprise software and AI systems**. I lead NovAIFlow in Miami, where I work directly with operations teams on everything from how to price a manufacturing order to how to reconcile freight charges.
 
-[Explore the motion gallery](https://luissalve.github.io/motion-studies/) · [Halden Peaks](https://luissalve.github.io/motion-studies/halden-peaks/) · [Pelagic](https://luissalve.github.io/motion-studies/pelagic/)
-
 ## Interactive demos
 
 All six run in your browser with sample data. No API keys or sign-in required.
@@ -34,6 +32,16 @@ All six run in your browser with sample data. No API keys or sign-in required.
 | [![Receiving desk with a pallet waiting for a bin](https://raw.githubusercontent.com/luissalve/cargo-receiving-lab/main/assets/preview.png)](https://luissalve.github.io/cargo-receiving-lab/) | [![Payment review showing why a transfer needs a second look](https://raw.githubusercontent.com/luissalve/invoice-match-lab/main/assets/preview.png)](https://luissalve.github.io/invoice-match-lab/) |
 | Scan a pallet twice. The log records both scans and the load gains weight only once. | Two invoices match one payment. See why the system asks a person to decide. |
 | [Try a scan](https://luissalve.github.io/cargo-receiving-lab/) · [JavaScript source](https://github.com/luissalve/cargo-receiving-lab) | [Review payments](https://luissalve.github.io/invoice-match-lab/) · [Python source](https://github.com/luissalve/invoice-match-lab) |
+
+## Motion Studies
+
+| [Halden Peaks](https://luissalve.github.io/motion-studies/halden-peaks/) | [Pelagic](https://luissalve.github.io/motion-studies/pelagic/) |
+| --- | --- |
+| [![A glass tower above a snow-covered valley](https://raw.githubusercontent.com/luissalve/motion-studies/main/docs/assets/halden.webp)](https://luissalve.github.io/motion-studies/halden-peaks/) | [![A translucent jellyfish in the sunlit ocean](https://raw.githubusercontent.com/luissalve/motion-studies/main/docs/assets/pelagic.png)](https://luissalve.github.io/motion-studies/pelagic/) |
+| Scroll from the valley to the rooftop pool. Reverse direction to see how video frames follow your scroll. | Follow a jellyfish as the light fades. Pause the animation or jump to one of four depths. |
+| [Ride to the roof](https://luissalve.github.io/motion-studies/halden-peaks/) · [Source](https://github.com/luissalve/motion-studies/tree/main/alpine-src) | [Start the dive](https://luissalve.github.io/motion-studies/pelagic/) · [Source](https://github.com/luissalve/motion-studies/tree/main/docs/pelagic) |
+
+[Browse the full gallery](https://luissalve.github.io/motion-studies/)
 
 ## What I build
 
