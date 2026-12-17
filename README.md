@@ -11,9 +11,17 @@
 
 I design, build and operate **enterprise software and AI systems**. I lead NovAIFlow in Miami, where I work directly with operations teams on everything from how to price a manufacturing order to how to reconcile freight charges.
 
+[Explore the motion gallery](https://luissalve.github.io/motion-studies/) · [Halden Peaks](https://luissalve.github.io/motion-studies/halden-peaks/) · [Pelagic](https://luissalve.github.io/motion-studies/pelagic/)
+
 ## Interactive demos
 
-These four examples run in your browser with synthetic data.
+All six run in your browser with sample data. No API keys or sign-in required.
+
+| [Multi-Agent MCP](https://luissalve.github.io/multi-agent-mcp/) | [AI Engineering Cookbook](https://luissalve.github.io/ai-engineering-cookbook/) |
+| --- | --- |
+| [![A router selects a lookup before sending a note to the writer](https://raw.githubusercontent.com/luissalve/multi-agent-mcp/main/docs/preview.png)](https://luissalve.github.io/multi-agent-mcp/) | [![Compare three sample answers with the terms used to grade them](https://raw.githubusercontent.com/luissalve/ai-engineering-cookbook/main/docs/preview.png)](https://luissalve.github.io/ai-engineering-cookbook/) |
+| Change the simulated router reply. Step through each tool call and see what the writer knows. | Shorten an answer to one word. Switch the scoring rule and see which test catches the missing detail. |
+| [Trace a request](https://luissalve.github.io/multi-agent-mcp/) · [TypeScript source](https://github.com/luissalve/multi-agent-mcp) | [Try the recipes](https://luissalve.github.io/ai-engineering-cookbook/) · [Python and TypeScript source](https://github.com/luissalve/ai-engineering-cookbook) |
 
 | [Quote Revision Lab](https://luissalve.github.io/quote-revision-lab/) | [Voice Handoff Lab](https://luissalve.github.io/voice-handoff-lab/) |
 | --- | --- |
