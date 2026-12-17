@@ -1,27 +1,27 @@
 # Luis Monsalve
 
-**Applied AI Engineer · Miami, FL · English & Spanish**
+**Applied AI Engineer at Xerographic USA · [NovAIFlow](https://novaiflow.com/) · Miami, FL**
 
-I started out coordinating field service calls. Now I build software that helps teams decide where a call should go, which service ticket it belongs to and when a person needs to take over.
+I design, build and operate enterprise software and AI systems. I lead NovAIFlow in Miami, where I work directly with operations teams on everything from how to price a manufacturing order to how to reconcile freight charges.
 
-At Xerographic USA, I build bilingual voice agents and connect AI assistants to service records through the Model Context Protocol (MCP). I also lead [NovAIFlow](https://novaiflow.com/), where I build custom software for operations teams.
+## What I build
 
-## Two examples you can inspect
+**Business platforms.** I work on multi-tenant ERP and logistics systems. In one quoting workflow, each line can be traced to a specific drawing revision and an approved quantity. In air cargo, I designed for a busy warehouse floor where scanning the same pallet sheet twice should still record the cargo only once.
 
-### [When does a request need a research step?](https://github.com/luissalve/multi-agent-mcp)
+**Applied AI.** I build bilingual voice agents and connect assistants to business data through the Model Context Protocol (MCP). I design tools around what each person can access and which actions need a human decision.
 
-A TypeScript example routes a request to a writer directly or sends it through a research step first. The local MCP server uses simulated search and in-memory notes. Start with the [architecture diagram](https://github.com/luissalve/multi-agent-mcp/blob/main/ARCHITECTURE.md) or see [how the router handles unexpected output](https://github.com/luissalve/multi-agent-mcp/blob/main/tests/orchestrator.test.ts).
+**Developer tools.** I build tools for coordinating coding agents, recovering project context and tying a code review to the exact revision and tests it covered.
 
-### [How can you test an AI workflow offline?](https://github.com/luissalve/ai-engineering-cookbook/tree/main/eval-harness)
+## Public code samples
 
-A small Python evaluation loop checks fixed responses against expected phrases. You can [read the evaluator](https://github.com/luissalve/ai-engineering-cookbook/blob/main/eval-harness/eval.py) and [inspect its tests](https://github.com/luissalve/ai-engineering-cookbook/blob/main/eval-harness/tests/test_eval.py) without an API key.
+[**Multi-Agent MCP**](https://github.com/luissalve/multi-agent-mcp) · TypeScript  
+Follow a request through a router, an optional research step and a writer. The example uses simulated search and in-memory notes. See the [architecture](https://github.com/luissalve/multi-agent-mcp/blob/main/ARCHITECTURE.md) and [routing tests](https://github.com/luissalve/multi-agent-mcp/blob/main/tests/orchestrator.test.ts).
 
-These are standalone teaching examples. Client code and data stay private.
+[**AI Engineering Cookbook**](https://github.com/luissalve/ai-engineering-cookbook/tree/main/eval-harness) · Python  
+A small [evaluation loop](https://github.com/luissalve/ai-engineering-cookbook/blob/main/eval-harness/eval.py) and its [tests](https://github.com/luissalve/ai-engineering-cookbook/blob/main/eval-harness/tests/test_eval.py) use fixed responses so you can run them without an API key.
 
-## Tools I use
+These examples are independent of my client projects. The production code and customer data stay private.
 
-**Applications** · Python, FastAPI, TypeScript, Node.js, React  
-**Voice and integrations** · Telnyx, ElevenLabs, MCP, OAuth  
-**Data and delivery** · PostgreSQL, pgvector, Docker, AWS, GitHub Actions
+**Stack** · Python, TypeScript, React, Node.js, PostgreSQL, Docker, AWS and GitHub Actions
 
-[LinkedIn](https://www.linkedin.com/in/luissalve/) · [Project examples](https://novaiflow.com/)
+[LinkedIn](https://www.linkedin.com/in/luissalve/) · [NovAIFlow](https://novaiflow.com/) · English & Spanish
