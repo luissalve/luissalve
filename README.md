@@ -1,27 +1,41 @@
-# Luis Monsalve
+<img src="./assets/miami.jpg" width="100%" alt="A sound wave merges into the Miami skyline, reflected in the water at night.">
 
-**Applied AI Engineer at Xerographic USA · [NovAIFlow](https://novaiflow.com/) · Miami, FL**
+<h1 align="center">Luis Monsalve</h1>
 
-I design, build and operate enterprise software and AI systems. I lead NovAIFlow in Miami, where I work directly with operations teams on everything from how to price a manufacturing order to how to reconcile freight charges.
+<p align="center">
+  <strong>Applied AI Engineer at Xerographic USA</strong><br>
+  <a href="https://www.linkedin.com/in/luissalve/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://novaiflow.com/">NovAIFlow</a> &nbsp;·&nbsp;
+  English &amp; Spanish
+</p>
+
+I design, build and operate **enterprise software and AI systems**. I lead NovAIFlow in Miami, where I work directly with operations teams on everything from how to price a manufacturing order to how to reconcile freight charges.
 
 ## What I build
 
-**Business platforms.** I work on multi-tenant ERP and logistics systems. In one quoting workflow, each line can be traced to a specific drawing revision and an approved quantity. In air cargo, I designed for a busy warehouse floor where scanning the same pallet sheet twice should still record the cargo only once.
+**ERP and logistics platforms**<br>
+I design multi-tenant ERP and logistics systems. In manufacturing, estimators can trace each quote line to the exact drawing revision and approved quantity. In air cargo, a second scan of the same pallet sheet doesn’t count the cargo twice.
 
-**Applied AI.** I build bilingual voice agents and connect assistants to business data through the Model Context Protocol (MCP). I design tools around what each person can access and which actions need a human decision.
+**Applied AI**<br>
+I build bilingual voice agents and connect assistants to business data through the Model Context Protocol (MCP). I design tools around what each person can access and which actions need a human decision.
 
-**Developer tools.** I build tools for coordinating coding agents, recovering project context and tying a code review to the exact revision and tests it covered.
+**Developer tools**<br>
+My tools help teams coordinate coding agents, recover project context and tie each code review to the exact revision and tests it covered.
+
+`Python` `TypeScript` `React` `Node.js` `PostgreSQL` `Docker` `AWS` `GitHub Actions`
 
 ## Public code samples
 
-[**Multi-Agent MCP**](https://github.com/luissalve/multi-agent-mcp) · TypeScript  
-Follow a request through a router, an optional research step and a writer. The example uses simulated search and in-memory notes. See the [architecture](https://github.com/luissalve/multi-agent-mcp/blob/main/ARCHITECTURE.md) and [routing tests](https://github.com/luissalve/multi-agent-mcp/blob/main/tests/orchestrator.test.ts).
+### [Multi-Agent MCP](https://github.com/luissalve/multi-agent-mcp) · `TypeScript`
 
-[**AI Engineering Cookbook**](https://github.com/luissalve/ai-engineering-cookbook/tree/main/eval-harness) · Python  
-A small [evaluation loop](https://github.com/luissalve/ai-engineering-cookbook/blob/main/eval-harness/eval.py) and its [tests](https://github.com/luissalve/ai-engineering-cookbook/blob/main/eval-harness/tests/test_eval.py) use fixed responses so you can run them without an API key.
+Follow a request through a router, an optional research step and a writer. The example uses simulated search and in-memory notes.
 
-These examples are independent of my client projects. The production code and customer data stay private.
+[Architecture](https://github.com/luissalve/multi-agent-mcp/blob/main/ARCHITECTURE.md) · [Routing tests](https://github.com/luissalve/multi-agent-mcp/blob/main/tests/orchestrator.test.ts)
 
-**Stack** · Python, TypeScript, React, Node.js, PostgreSQL, Docker, AWS and GitHub Actions
+### [AI Engineering Cookbook](https://github.com/luissalve/ai-engineering-cookbook/tree/main/eval-harness) · `Python`
 
-[LinkedIn](https://www.linkedin.com/in/luissalve/) · [NovAIFlow](https://novaiflow.com/) · English & Spanish
+Run a small evaluation loop with fixed responses and inspect the results without an API key.
+
+[Evaluation loop](https://github.com/luissalve/ai-engineering-cookbook/blob/main/eval-harness/eval.py) · [Evaluation tests](https://github.com/luissalve/ai-engineering-cookbook/blob/main/eval-harness/tests/test_eval.py)
+
+*These examples are independent of my client projects. Production code and customer data stay private.*
