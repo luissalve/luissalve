@@ -11,6 +11,16 @@
 
 I design, build and operate **enterprise software and AI systems**. I lead NovAIFlow in Miami, where I work directly with operations teams on everything from how to price a manufacturing order to how to reconcile freight charges.
 
+## Interactive demos
+
+Both run in your browser with synthetic data.
+
+| [Cargo Receiving Lab](https://luissalve.github.io/cargo-receiving-lab/) | [Invoice Match Lab](https://luissalve.github.io/invoice-match-lab/) |
+| --- | --- |
+| [![Receiving desk with a pallet waiting for a bin](https://raw.githubusercontent.com/luissalve/cargo-receiving-lab/main/assets/preview.png)](https://luissalve.github.io/cargo-receiving-lab/) | [![Payment review showing why a transfer needs a second look](https://raw.githubusercontent.com/luissalve/invoice-match-lab/main/assets/preview.png)](https://luissalve.github.io/invoice-match-lab/) |
+| Scan a pallet twice. The log records both scans and the load gains weight only once. | Two invoices match one payment. See why the system asks a person to decide. |
+| [Try a scan](https://luissalve.github.io/cargo-receiving-lab/) · [JavaScript source](https://github.com/luissalve/cargo-receiving-lab) | [Review payments](https://luissalve.github.io/invoice-match-lab/) · [Python source](https://github.com/luissalve/invoice-match-lab) |
+
 ## What I build
 
 **ERP and logistics platforms**<br>
@@ -24,7 +34,7 @@ My tools help teams coordinate coding agents, recover project context and tie ea
 
 `Python` `TypeScript` `React` `Node.js` `PostgreSQL` `Docker` `AWS` `GitHub Actions`
 
-## Public code samples
+## AI engineering samples
 
 ### [Multi-Agent MCP](https://github.com/luissalve/multi-agent-mcp) · `TypeScript`
 
