@@ -13,28 +13,30 @@ I design, build and operate **enterprise software and AI systems**. I lead NovAI
 
 ## Engineering case studies
 
-Five decisions I made in production systems, with the checks behind each result. I rounded figures and omitted client details. [Leer en español](https://lmonsalveservices.com/es/#proof)
+Five decisions I made in production systems, with the checks behind each result. I rounded figures and omitted client details.
+
+[Portfolio in English](https://lmonsalveservices.com/#proof) · [Leer en español](https://lmonsalveservices.com/es/#proof)
 
 <table>
   <tr>
-    <td width="36%"><a href="https://lmonsalveservices.com/#manufacturing"><img width="100%" src="./assets/cases/manufacturing.webp" alt="Work Order Drawings case study"></a></td>
-    <td width="64%"><strong><a href="https://lmonsalveservices.com/#manufacturing">Generating drawings from work order lines</a></strong><br>I taught the parser to read five ways of writing dimensions. Drawing coverage rose from <strong>73% to 94%</strong> on the same 1,000+ line descriptions.</td>
+    <td width="36%"><a href="./cases/manufacturing.md"><img width="100%" src="./assets/cases/manufacturing.webp" alt="Work Order Drawings case study"></a></td>
+    <td width="64%"><strong><a href="./cases/manufacturing.md">Generating drawings from work order lines</a></strong><br>I taught the parser to read five ways of writing dimensions. Drawing coverage rose from <strong>73% to 94%</strong> on the same 1,000+ line descriptions.</td>
   </tr>
   <tr>
-    <td width="36%"><a href="https://lmonsalveservices.com/#migration"><img width="100%" src="./assets/cases/migration.webp" alt="Customer Matching case study"></a></td>
-    <td width="64%"><strong><a href="https://lmonsalveservices.com/#migration">Matching customers to companies</a></strong><br>Names, aliases and similarity search linked <strong>about 90%</strong> of historical customer records to companies. Human review and directory updates brought coverage <strong>above 99%</strong>.</td>
+    <td width="36%"><a href="./cases/migration.md"><img width="100%" src="./assets/cases/migration.webp" alt="Customer Matching case study"></a></td>
+    <td width="64%"><strong><a href="./cases/migration.md">Matching customers to companies</a></strong><br>Names, aliases and similarity search linked <strong>about 90%</strong> of historical customer records to companies. Human review and directory updates brought coverage <strong>above 99%</strong>.</td>
   </tr>
   <tr>
-    <td width="36%"><a href="https://lmonsalveservices.com/#freight"><img width="100%" src="./assets/cases/freight.webp" alt="Freight Verification case study"></a></td>
-    <td width="64%"><strong><a href="https://lmonsalveservices.com/#freight">Checking freight after an import</a></strong><br>I compared <strong>hundreds of shipment files</strong> with the source after import. Every field, reference and party role I checked matched.</td>
+    <td width="36%"><a href="./cases/freight.md"><img width="100%" src="./assets/cases/freight.webp" alt="Freight Verification case study"></a></td>
+    <td width="64%"><strong><a href="./cases/freight.md">Checking freight after an import</a></strong><br>I compared <strong>hundreds of shipment files</strong> with the source after import. Every field, reference and party role I checked matched.</td>
   </tr>
   <tr>
-    <td width="36%"><a href="https://lmonsalveservices.com/#documents"><img width="100%" src="./assets/cases/documents.webp" alt="Document OCR case study"></a></td>
-    <td width="64%"><strong><a href="https://lmonsalveservices.com/#documents">Catching a missing line in a photo</a></strong><br>The fastest OCR setup skipped legible text. I compared <strong>27 scans</strong> of three photos across five configurations and chose one that kept the details operators needed.</td>
+    <td width="36%"><a href="./cases/documents.md"><img width="100%" src="./assets/cases/documents.webp" alt="Document OCR case study"></a></td>
+    <td width="64%"><strong><a href="./cases/documents.md">Catching a missing line in a photo</a></strong><br>The fastest OCR setup skipped legible text. I compared <strong>27 scans</strong> of three photos across five configurations and chose one that kept the details operators needed.</td>
   </tr>
   <tr>
-    <td width="36%"><a href="https://lmonsalveservices.com/#voice"><img width="100%" src="./assets/cases/voice.webp" alt="Voice Handoffs case study"></a></td>
-    <td width="64%"><strong><a href="https://lmonsalveservices.com/#voice">Verifying a voice agent’s actions</a></strong><br>Across <strong>1,000+ transcribed calls</strong>, about 1 in 100 had an interrupted tool action. I protected call transfers from interruptions and added a regression test.</td>
+    <td width="36%"><a href="./cases/voice.md"><img width="100%" src="./assets/cases/voice.webp" alt="Voice Handoffs case study"></a></td>
+    <td width="64%"><strong><a href="./cases/voice.md">Verifying a voice agent’s actions</a></strong><br>Across <strong>1,000+ transcribed calls</strong>, about 1 in 100 had an interrupted tool action. I protected call transfers from interruptions and added a regression test.</td>
   </tr>
 </table>
 
