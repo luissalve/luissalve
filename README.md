@@ -41,6 +41,12 @@ All six run in your browser with sample data. No API keys or sign-in required.
 | Scroll from the valley to the rooftop pool. Reverse direction to see how video frames follow your scroll. | Follow a jellyfish as the light fades. Pause the animation or jump to one of four depths. |
 | [Ride to the roof](https://luissalve.github.io/motion-studies/halden-peaks/) · [Source](https://github.com/luissalve/motion-studies/tree/main/alpine-src) | [Start the dive](https://luissalve.github.io/motion-studies/pelagic/) · [Source](https://github.com/luissalve/motion-studies/tree/main/docs/pelagic) |
 
+| [Synthora](https://luissalve.github.io/motion-studies/synthora/) | [Ambrel Grid](https://luissalve.github.io/motion-studies/energy-fibres/) |
+| --- | --- |
+| [![An orange plasma ring beside Synthora’s call workflow](https://raw.githubusercontent.com/luissalve/motion-studies/main/docs/assets/synthora.webp)](https://luissalve.github.io/motion-studies/synthora/) | [![Golden fibres trace the flow of solar power in Ambrel Grid](https://raw.githubusercontent.com/luissalve/motion-studies/main/docs/assets/energy-fibres.webp)](https://luissalve.github.io/motion-studies/energy-fibres/) |
+| A caller changes the appointment from Thursday to Friday. Choose a new time and review the sample work order. | Move the clock to sunset. Switch the battery off and see how much more power the grid needs to supply. |
+| [Review a call](https://luissalve.github.io/motion-studies/synthora/) · [Source](https://github.com/luissalve/motion-studies/tree/main/docs/synthora) | [Try the model](https://luissalve.github.io/motion-studies/energy-fibres/) · [Source](https://github.com/luissalve/motion-studies/tree/main/docs/energy-fibres) |
+
 [Browse the full gallery](https://luissalve.github.io/motion-studies/)
 
 ## What I build
