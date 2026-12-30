@@ -120,7 +120,7 @@ Six browser demos isolate engineering decisions from larger systems. They use sa
 
 ### [Multi-Agent MCP](https://github.com/luissalve/multi-agent-mcp) · `TypeScript`
 
-The TypeScript implementation separates routing from execution. Tests compare the browser trace with the underlying agent workflow. Search is simulated and notes are held in memory.
+The TypeScript implementation separates routing from execution. Tests compare browser routing with the TypeScript parser and replay tool calls against an in-memory MCP server. Search is simulated and notes are held in memory.
 
 [Architecture](https://github.com/luissalve/multi-agent-mcp/blob/main/ARCHITECTURE.md) · [Routing tests](https://github.com/luissalve/multi-agent-mcp/blob/main/tests/orchestrator.test.ts)
 
