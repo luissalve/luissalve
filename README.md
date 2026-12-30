@@ -3,15 +3,16 @@
 <h1 align="center">Luis Monsalve</h1>
 
 <p align="center">
-  <strong>AI Engineer at Xerographic USA</strong><br>
+  <strong>Frontier Software Development Engineer</strong><br>
+  AI Agents, Developer Tools &amp; Enterprise Platforms<br>
   <a href="https://www.linkedin.com/in/luissalve/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://novaiflow.com/">NovAIFlow</a> &nbsp;·&nbsp;
   English &amp; Spanish
 </p>
 
-I design, build and operate **enterprise platforms with AI**. I work with operations teams to understand how a business runs, then take responsibility for the architecture, implementation and production support.
+I build **enterprise platforms, AI agents and developer tools**. I work directly with operations teams from the first design decisions through deployment and production support.
 
-At **Xerographic USA**, I build software that connects customer conversations with service records across voice, messaging and email. I also lead **NovAIFlow**, my independent engineering practice in Miami.
+As an **AI Engineer at Xerographic USA**, I connect customer conversations with service records across voice, messaging and email. I also lead **NovAIFlow**, my independent engineering practice in Miami.
 
 ## Engineering case studies
 
