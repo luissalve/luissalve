@@ -55,7 +55,14 @@ These five cases explain design decisions I made in production, how I tested the
 
 ## Interactive demos
 
-Six browser demos isolate engineering decisions from larger systems. They use sample data and run without credentials.
+Seven browser demos isolate engineering decisions from larger systems. They use sample data and run without credentials.
+
+<table>
+  <tr>
+    <td width="42%"><a href="https://luissalve.github.io/agent-review-lab/"><img width="100%" src="https://raw.githubusercontent.com/luissalve/agent-review-lab/main/assets/cover.png" alt="Agent Review Lab. Two branches converge on one approval."></a></td>
+    <td width="58%"><strong><a href="https://luissalve.github.io/agent-review-lab/">Agent Review Lab</a></strong><br>Coordinate two simulated coding agents and run real tests in the browser. A late edit makes the previous test run and approval stale, even when the new code behaves the same.<br><br><a href="https://luissalve.github.io/agent-review-lab/">Try the review workflow</a> · <a href="https://github.com/luissalve/agent-review-lab">JavaScript source</a> · EN / ES</td>
+  </tr>
+</table>
 
 | [Multi-Agent MCP](https://luissalve.github.io/multi-agent-mcp/) | [AI Engineering Cookbook](https://luissalve.github.io/ai-engineering-cookbook/) |
 | --- | --- |
