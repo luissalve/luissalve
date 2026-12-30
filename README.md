@@ -1,4 +1,4 @@
-<img src="./assets/miami.jpg" width="100%" alt="A sound wave merges into the Miami skyline, reflected in the water at night.">
+<img src="./assets/miami.jpg" width="100%" alt="A blue and gold sound wave flows into the sunlit Miami skyline.">
 
 <h1 align="center">Luis Monsalve</h1>
 
@@ -66,19 +66,19 @@ Seven browser demos isolate engineering decisions from larger systems. They use 
 
 | [Multi-Agent MCP](https://luissalve.github.io/multi-agent-mcp/) | [AI Engineering Cookbook](https://luissalve.github.io/ai-engineering-cookbook/) |
 | --- | --- |
-| [![A router selects a lookup before sending a note to the writer](https://raw.githubusercontent.com/luissalve/multi-agent-mcp/main/docs/preview.png)](https://luissalve.github.io/multi-agent-mcp/) | [![Compare three sample answers with the terms used to grade them](https://raw.githubusercontent.com/luissalve/ai-engineering-cookbook/main/docs/preview.png)](https://luissalve.github.io/ai-engineering-cookbook/) |
+| [![A router selects a lookup before sending a note to the writer](https://raw.githubusercontent.com/luissalve/multi-agent-mcp/main/assets/cover.png)](https://luissalve.github.io/multi-agent-mcp/) | [![Compare three sample answers with the terms used to grade them](https://raw.githubusercontent.com/luissalve/ai-engineering-cookbook/main/assets/cover.png)](https://luissalve.github.io/ai-engineering-cookbook/) |
 | The router proposes a path. The orchestrator controls tool execution and the context passed to the writer. | Compare scoring rules that can accept incomplete answers, and examine how passage boundaries affect retrieval. |
 | [Trace a request](https://luissalve.github.io/multi-agent-mcp/) · [TypeScript source](https://github.com/luissalve/multi-agent-mcp) | [Try the recipes](https://luissalve.github.io/ai-engineering-cookbook/) · [Python and TypeScript source](https://github.com/luissalve/ai-engineering-cookbook) |
 
 | [Quote Revision Lab](https://luissalve.github.io/quote-revision-lab/) | [Voice Handoff Lab](https://luissalve.github.io/voice-handoff-lab/) |
 | --- | --- |
-| [![Quote Revision Lab interactive demo](https://raw.githubusercontent.com/luissalve/quote-revision-lab/main/assets/preview.png)](https://luissalve.github.io/quote-revision-lab/) | [![Voice Handoff Lab interactive demo](https://raw.githubusercontent.com/luissalve/voice-handoff-lab/main/assets/preview.png)](https://luissalve.github.io/voice-handoff-lab/) |
+| [![Quote Revision Lab interactive demo](https://raw.githubusercontent.com/luissalve/quote-revision-lab/main/assets/cover.png)](https://luissalve.github.io/quote-revision-lab/) | [![Voice Handoff Lab interactive demo](https://raw.githubusercontent.com/luissalve/voice-handoff-lab/main/assets/cover.png)](https://luissalve.github.io/voice-handoff-lab/) |
 | Trace cost changes to drawing revisions, rates and quantities. A revised estimate requires a fresh review while the original approval stays intact. | Reviewers can trace each handoff detail to an English or Spanish sample call. Editing the handoff invalidates its approval. |
 | [Compare drawings](https://luissalve.github.io/quote-revision-lab/) · [JavaScript source](https://github.com/luissalve/quote-revision-lab) | [Listen to a call](https://luissalve.github.io/voice-handoff-lab/) · [JavaScript source](https://github.com/luissalve/voice-handoff-lab) |
 
 | [Cargo Receiving Lab](https://luissalve.github.io/cargo-receiving-lab/) | [Invoice Match Lab](https://luissalve.github.io/invoice-match-lab/) |
 | --- | --- |
-| [![Warehouse receiving register and event history](https://raw.githubusercontent.com/luissalve/cargo-receiving-lab/main/assets/preview.png)](https://luissalve.github.io/cargo-receiving-lab/) | [![Payment review showing why a transfer needs a second look](https://raw.githubusercontent.com/luissalve/invoice-match-lab/main/assets/preview.png)](https://luissalve.github.io/invoice-match-lab/) |
+| [![Warehouse receiving register and event history](https://raw.githubusercontent.com/luissalve/cargo-receiving-lab/main/assets/cover.png)](https://luissalve.github.io/cargo-receiving-lab/) | [![Payment review showing why a transfer needs a second look](https://raw.githubusercontent.com/luissalve/invoice-match-lab/main/assets/cover.png)](https://luissalve.github.io/invoice-match-lab/) |
 | A separate event log lets reviewers reconstruct inventory discrepancies while preserving accepted quantities. | Batch reconciliation flags competing claims on an invoice before proposing any matches. The result stays consistent when rows are reordered. |
 | [Explore inventory controls](https://luissalve.github.io/cargo-receiving-lab/) · [JavaScript source](https://github.com/luissalve/cargo-receiving-lab) | [Review payments](https://luissalve.github.io/invoice-match-lab/) · [Python source](https://github.com/luissalve/invoice-match-lab) |
 
